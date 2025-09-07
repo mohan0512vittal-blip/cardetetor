@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Car Identifier</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs"></script>
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            padding: 40px;
+        }
+
+        img {
+            max-width: 400px;
+            margin: 20px auto;
+            display: block;
+        }
+
+        #result {
+            margin-top: 20px;
+            font-size: 20px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>🚘 Car Identifier</h1>
+    <input type="file" id="upload" accept="image/*">
+    <img id="preview">
+    <div id="result">Upload a car image to identify it</div>
+    <script src="labels.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
